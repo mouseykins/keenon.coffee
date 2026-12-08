@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gear and Discount Codes · Keen On Coffee</title>
+<meta name="description" content="The coffee gear from Martin Keen's reviews, with his discount codes and links.">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700;800;900&family=Doto:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=3">
+</head>
+<body>
+<main class="links-page">
+  <a href="https://keenon.coffee/"><img class="logo logo-small" src="../logo.svg" alt="Keen On Coffee" width="1656" height="1108"></a>
+
+  <article class="panel" aria-labelledby="links-title">
+    <h1 id="links-title">Gear &amp; Codes</h1>
+    <p class="serving"><b>Serving size</b> one discount code per machine</p>
+    <div class="rule-heavy"></div>
+    <ul class="rows">
+      <li class="invert big"><span class="k"><b><a href="https://www.youtube.com/@keenoncoffee">Watch the reviews on YouTube</a></b></span><span class="v">@keenoncoffee</span></li>
+    </ul>
+    <div class="rule-medium"></div>
+
+    <ul class="rows deals">
+      <li class="deal">
+        <a class="deal-link" href="https://www.silonn.com/products/silonn-nugget-ice-maker-countertop-with-app-voice-control?utm_source=youtube&amp;utm_medium=influencer&amp;utm_campaign=keenoncoffee&amp;utm_content=smart_nugget_ice_maker_review"><b>Silonn</b> Nugget Ice Maker</a>
+        <span class="deal-codes"><button class="code" data-code="SL-KEENONCOFFEE">SL-KEENONCOFFEE</button><span class="off">$30 off</span></span>
+      </li>
+      <li class="deal">
+        <a class="deal-link" href="https://www.gemilai.com/?ref=MARTINKEEN"><b>Gemilai</b> espresso machines</a>
+        <span class="deal-codes"><span class="for">Whale G3038A</span><button class="code" data-code="KEEN3038A">KEEN3038A</button><span class="off">$100 off</span></span>
+        <span class="deal-codes"><span class="for">G3028A</span><button class="code" data-code="KEEN3028A">KEEN3028A</button><span class="off">$60 off</span></span>
+        <span class="deal-codes"><span class="for">Ele One G3828A</span><button class="code" data-code="KEEN3828A">KEEN3828A</button><span class="off">$50 off</span></span>
+      </li>
+      <li class="deal">
+        <a class="deal-link" href="https://mywirsh.com/eccmku"><b>Geimori</b> GU64 grinder</a>
+        <span class="deal-codes"><button class="code" data-code="KEENONCOFFEE">KEENONCOFFEE</button><span class="off">15% off</span></span>
+      </li>
+      <li class="deal">
+        <a class="deal-link" href="https://mywirsh.com/7gdpsn"><b>Geimori</b> GU63 grinder</a>
+        <span class="deal-codes"><button class="code" data-code="KEENONCOFFEE">KEENONCOFFEE</button><span class="off">15% off</span></span>
+      </li>
+      <li class="deal">
+        <a class="deal-link" href="https://mywirsh.com/9axrjz"><b>CITALY</b> GO-1 portable espresso</a>
+        <span class="deal-codes"><button class="code" data-code="KEENONCOFFEE">KEENONCOFFEE</button><span class="off">discount</span></span>
+      </li>
+      <li class="deal">
+        <a class="deal-link" href="https://gevi.com/products/gevi-grindmaster-ultimate-stepless-coffee-grinder?discount=KEEN10"><b>Gevi</b> Velpro 400 grinder</a>
+        <span class="deal-codes"><button class="code" data-code="KEEN10">KEEN10</button><span class="off">10% off</span></span>
+      </li>
+    </ul>
+
+    <div class="rule-medium"></div>
+    <ul class="rows">
+      <li class="note"><span class="k">Tap a code to copy it. Some links are affiliate links: if you buy through them I may earn a commission, at no extra cost to you.</span></li>
+    </ul>
+    <div class="rule-medium"></div>
+    <ul class="rows">
+      <li><span class="k"><b>TikTok</b></span><span class="v"><a href="https://www.tiktok.com/@iamkeenoncoffee">@iamkeenoncoffee</a></span></li>
+      <li><span class="k"><b>Instagram</b></span><span class="v"><a href="https://www.instagram.com/iamkeenoncoffee/">@iamkeenoncoffee</a></span></li>
+      <li><span class="k"><b>Business enquiries</b></span><span class="v"><a href="mailto:martin@keenon.coffee">martin@keenon.coffee</a></span></li>
+    </ul>
+    <div class="rule-heavy"></div>
+    <p class="lot">KOC GEAR LIST 26-342</p>
+  </article>
+
+  <footer>
+    <a href="../">keenon.coffee</a>
+    <a href="../privacy/">Privacy policy</a>
+  </footer>
+</main>
+<script>
+document.querySelectorAll('.code').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var c = b.dataset.code;
+    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = c; }, 1400); };
+    if (navigator.clipboard) navigator.clipboard.writeText(c).then(done, done); else done();
+  });
+});
+</script>
+</body>
+</html>

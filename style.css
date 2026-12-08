@@ -129,3 +129,52 @@ footer {
   .rows li { flex-wrap: wrap; gap: 2px 12px; }
   .rows .v { white-space: normal; }
 }
+
+/* Links page (/links): link-in-bio list of gear and discount codes */
+.logo-small { max-width: 260px; margin-bottom: 28px; }
+.links-page main, main.links-page { padding-top: 32px; }
+.rows .big { font-size: 19px; }
+.rows .big a { text-decoration: none; }
+.deals .deal {
+  display: block;
+  padding: 11px 0 10px;
+}
+.deal-link {
+  display: block;
+  font-size: 20px;
+  font-weight: 400;
+  text-decoration: none;
+}
+.deal-link b { font-weight: 900; letter-spacing: -0.01em; }
+.deal-link::after { content: " \2192"; font-weight: 900; }
+.deal-link:hover { text-decoration: underline; }
+.deal-codes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 6px;
+  font-size: 16px;
+}
+.deal-codes:has(.for) { display: grid; grid-template-columns: 8.2em auto auto; justify-content: start; }
+@media (max-width: 480px) {
+  .deal-codes:has(.for) { grid-template-columns: auto auto; row-gap: 2px; }
+  .deal-codes .for { grid-column: 1 / -1; font-size: 14px; margin-top: 4px; }
+}
+.deal-codes .for { white-space: nowrap; }
+.deal-codes .off { white-space: nowrap; }
+.deal-codes .off { font-weight: 800; }
+.code {
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 2px dashed var(--ink);
+  padding: 3px 9px 2px;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+}
+.code:hover { background: var(--ink); color: var(--paper); }
+.code:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.rows .note { font-size: 15px; }
