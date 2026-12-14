@@ -178,3 +178,8 @@ footer {
 .code:hover { background: var(--ink); color: var(--paper); }
 .code:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .rows .note { font-size: 15px; }
+
+/* Cold brew kit guide (/coldbrew): QR card target, printed on every kit */
+.kit-page .kit-h { font-size: clamp(24px, 6vw, 30px); padding: 12px 0 4px; letter-spacing: -0.03em; }
+.kit-page .text-panel p { margin: 6px 0 10px; }
+.kit-page .text-panel ul { margin: 4px 0 12px; }
