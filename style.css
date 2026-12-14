@@ -183,3 +183,12 @@ footer {
 .kit-page .kit-h { font-size: clamp(24px, 6vw, 30px); padding: 12px 0 4px; letter-spacing: -0.03em; }
 .kit-page .text-panel p { margin: 6px 0 10px; }
 .kit-page .text-panel ul { margin: 4px 0 12px; }
+.kit-page .kit-part { font-size: clamp(32px, 8vw, 44px); padding: 14px 0 2px; scroll-margin-top: 12px; }
+.kit-page section { scroll-margin-top: 12px; }
+.kit-page .kit-sub { margin: 2px 0 8px; font-size: 17px; }
+.kit-page h3.kit-h { margin: 0; border-top: var(--hair) solid var(--ink); }
+.kit-page .gear .what { display: block; font-size: 15px; font-weight: 400; margin-top: 2px; }
+.kit-page .kit-nav a { text-decoration: none; }
+.kit-page .kit-nav a:hover { text-decoration: underline; }
+.kit-page ol.steps { margin: 8px 0 12px; padding-left: 24px; }
+.kit-page ol.steps li { margin: 5px 0; }
